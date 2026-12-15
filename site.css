@@ -1,0 +1,15 @@
+:root { --main: #7c5cf0; --bg: #faf9fe; --card: #fff; --text: #252333; --sub: #6f6b80; --line: #e8e5f2; }
+@media (prefers-color-scheme: dark) { :root { --main: #a78bfa; --bg: #15141c; --card: #1f1d2a; --text: #f1eff8; --sub: #a39fb5; --line: #33303f; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.8 -apple-system, "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+header a { color: var(--main); font-weight: 800; font-size: 22px; text-decoration: none; letter-spacing: .08em; }
+h1 { font-size: 26px; line-height: 1.4; margin: 24px 0 8px; }
+h2 { font-size: 19px; margin: 36px 0 8px; }
+p, li { color: var(--text); }
+.lead { color: var(--sub); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 22px; margin: 16px 0; }
+a { color: var(--main); }
+ol, ul { padding-left: 1.3em; }
+footer { margin-top: 48px; color: var(--sub); font-size: 13px; border-top: 1px solid var(--line); padding-top: 16px; }
+.todo { background: #fff4d6; color: #5c4300; padding: 0 6px; border-radius: 6px; }
